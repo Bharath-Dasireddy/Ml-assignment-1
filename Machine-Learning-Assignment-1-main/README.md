@@ -1,5 +1,5 @@
 # Machine-Learning-Assignment-1
-# Ponduru Vaishnavi - 700780632
+# Dasireddy Bharath Reddy - 700766401
 
 This project implements linear regression from scratch on synthetic data (y = 3 + 4x + noise) and compares two approaches to estimate parameters:
 
